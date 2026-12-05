@@ -1,11 +1,11 @@
 import os
+import asyncio
 import threading
 import uvicorn
 from fastapi import FastAPI
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup, CopyTextButton
 from telegram.ext import Application, CommandHandler, ContextTypes
 
-# केवल BOT_TOKEN (Render Environment Variable में डालें या यहीं लिखें)
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
 
 # --- Render Web Server (Port Binding) ---
@@ -40,6 +40,10 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     )
 
 def main():
+    # Python 3.14+ के लिए MainThread पर event loop सेट करें
+    loop = asyncio.new_event_loop()
+    asyncio.set_event_loop(loop)
+
     # बैकग्राउंड में FastAPI पोर्ट सर्वर चालू करें
     threading.Thread(target=run_web_server, daemon=True).start()
 
