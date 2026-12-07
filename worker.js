@@ -5,7 +5,8 @@
 
 const URLS = [
   "https://ac-advance-sharing-bot.onrender.com/health",
-  // "https://story-seller-bot-0jtb.onrender.com/ping",   // add more lines like this if you need them
+  "https://story-seller-bot-0jtb.onrender.com/ping",
+  // "https://another-service.onrender.com/health",   // add more lines like this if you need them
 ];
 
 export default {
