@@ -1,5 +1,5 @@
 {
-  "name": "render-pinger",
+  "name": "bot-py",
   "version": "1.0.0",
   "private": true,
   "description": "Cloudflare Worker that pings a Render URL every 2 minutes",
