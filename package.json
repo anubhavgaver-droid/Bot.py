@@ -1,3 +1,9 @@
-python-telegram-bot==21.10
-fastapi
-uvicorn
+{
+  "name": "render-pinger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Worker that pings a Render URL every 2 minutes",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  }
+}
