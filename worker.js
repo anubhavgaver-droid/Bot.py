@@ -8,6 +8,7 @@ const URLS = [
   "https://story-seller-bot-0jtb.onrender.com/ping",
   "https://fakuu-agy4.onrender.com",
   "https://new-version-v7.onrender.com",
+  "https://cccccc-lgdx.onrender.com",
   // "https://another-service.onrender.com/health",   // add more lines like this if you need them
 ];
 
